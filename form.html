@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de inscrição Trilhas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Formulário de inscrição</h1>
+    <p>Preencha os dados abaixo para fazer sua inscrição no Programa Trilhas</p>
+    <br><br>
+    <h1>
+        Informações do participante
+    </h1>
+    <form action="login.php" method="post">
+    <p>Nome completo</p>
+<input type="text"name="user" placeholder="digite seu nome">
+ </form>
+
+ <br><br>
+ <form>
+    Data de nascimento:
+    <input type="date" id = "nascimento" name="data de nascimento" min="1900-01-01" max="2026-11-26">
+
+    <br><br>
+    
+    <label for="cpf">CPF:</label>
+    <input 
+    type="cpf" 
+    id = "cpf"
+    name="cpf"
+    placeholder="000.000.000-00"
+    pattern="\d{3}.\d{3}.\d{3}-\d{2}"
+    title="Digite o seu cpf no formato '000.000.000-00':"
+    maxlength="14"
+    required
+    >
+
+
+    Sexo:
+    <input type="radio" name="sexo" value="masculino"> Masculino
+    <input type="radio" name="sexo" value="feminino"> Feminino
+
+    <br><br>
+    
+    Email:
+                
+                 <p>
+                  <label for="email"><strong>E-mail:</strong></label><br>
+                  <input 
+                    type="email" 
+                    id="email" 
+                    name="email" 
+                    placeholder="seuemail@exemplo.com" 
+                    size="60" 
+                    pattern="[a-z0-9._%+\-]+@[a-z0-9.\-]+\.[a-z]{2,}$"
+                    title="Por favor, insira um endereço de e-mail válido (exemplo: nome@dominio.com)."
+                    required
+                  ><br>
+                  <small><em>Formato válido: usuario@dominio.com</em></small>
+                <br><br>
+                <p>
+                     <label for="Telefone"><strong>Telefone</strong></label>
+                        <input 
+                        type="tel" 
+                        id="telefone" 
+                        name="telefone" 
+                        placeholder="(11) 99999-9999" 
+                        pattern="^\(?\d{2}\)?\s?\d{4,5}-?\d{4}$" 
+                        title="Digite um telefone válido com DDD. Ex: (11) 99999-9999 ou 11999999999" 
+                        required>
+                </p>
+                 <p>
+                  <input type="checkbox" id="termos" name="termos" required>
+                  <label for="termos">Li e aceito os <a href="#termos">Termos de Uso</a> e a <a href="#privacidade">Política de Privacidade</a>.</label>
+                </p>
+
+
+    
+   
+
+        
+</form>
+</body>
+</html>
