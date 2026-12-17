@@ -2,7 +2,7 @@
 
 Formulário de inscrição com **validação dos campos em JavaScript**, feito durante o Programa Trilhas.
 
-🔗 **Acesse:** [atividadetrilhas.vercel.app](https://atividadetrilhas.vercel.app/)
+**Acesse:** [atividadetrilhas.vercel.app](https://atividadetrilhas.vercel.app/)
 
 ## Funcionalidades
 
