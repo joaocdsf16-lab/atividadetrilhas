@@ -15,7 +15,7 @@ Formulário de inscrição com **validação dos campos em JavaScript**, feito d
 
 ## Tecnologias
 
-HTML5 · CSS3 · JavaScript · Git/GitHub · Vercel
+HTML5 · CSS · JavaScript · Git/GitHub · Vercel
 
 ## Como executar
 
