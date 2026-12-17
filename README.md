@@ -19,4 +19,4 @@ HTML5 · CSS3 · JavaScript · Git/GitHub · Vercel
 
 ## Como executar
 
-O projeto já está no ar no link acima. Para rodar no seu computador, baixe o repositório e abra o arquivo `index.html` no navegador.
+O projeto já está no ar no link do inicio. Para rodar no seu computador, baixe o repositório e abra o arquivo index.html no navegador.
